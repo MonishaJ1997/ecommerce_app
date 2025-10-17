@@ -1,0 +1,7 @@
+/* src/index.css */
+
+/* 1) Tailwind core directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
